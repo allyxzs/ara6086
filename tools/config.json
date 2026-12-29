@@ -1,0 +1,33 @@
+{
+ "n": 6086,
+ "name": "Neighborhood Festivals & Traditions Planner",
+ "function": "Calendar of street and neighborhood festivals",
+ "palette": "#a3e635",
+ "layout": "banner-top",
+ "port": 60860,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Festivals on my calendar",
+  "Already scheduled",
+  "Scheduled per month",
+  "Months ahead"
+ ],
+ "outputs": [
+  "Still to schedule",
+  "Needed per month",
+  "Projected scheduled",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 26 q46 26 92 0\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"5\"/><path d=\"M30 34 l8 22 l10-20 M56 40 l6 22 l10-20 M82 36 l6 20 l10-18\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
